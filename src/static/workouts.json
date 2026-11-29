@@ -8809,6 +8809,173 @@
     "exercise_count": 5
   },
   {
+    "id": "5eeaaf69e6ca",
+    "title": "晨间锻炼 ☀️",
+    "start_time": "Nov 29, 2026, 2:03 AM",
+    "end_time": "Nov 29, 2026, 3:22 AM",
+    "duration_seconds": 0,
+    "description": "",
+    "source": "hevy",
+    "exercises": [
+      {
+        "name": "Crunch",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 5,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 6,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 7,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 8,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 9,
+            "type": "normal",
+            "reps": 20
+          }
+        ]
+      },
+      {
+        "name": "Push Up",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 5,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 6,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 7,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 8,
+            "type": "normal",
+            "reps": 20
+          },
+          {
+            "index": 9,
+            "type": "normal",
+            "reps": 20
+          }
+        ]
+      },
+      {
+        "name": "Ab Wheel",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "reps": 15
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "reps": 15
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "reps": 15
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "reps": 15
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "reps": 15
+          },
+          {
+            "index": 5,
+            "type": "normal",
+            "reps": 15
+          },
+          {
+            "index": 6,
+            "type": "normal",
+            "reps": 15
+          }
+        ]
+      }
+    ],
+    "total_volume_kg": 0.0,
+    "total_sets": 27,
+    "exercise_count": 3
+  },
+  {
     "id": "3f0b29a343e0",
     "title": "4 腿➕腹部",
     "start_time": "Nov 27, 2026, 4:12 AM",
