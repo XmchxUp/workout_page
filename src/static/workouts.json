@@ -23607,6 +23607,76 @@
     "exercise_count": 6
   },
   {
+    "id": "ed0151825262",
+    "title": "晨间锻炼 ☀️",
+    "start_time": "Dec 1, 2026, 4:03 AM",
+    "end_time": "Dec 1, 2026, 4:36 AM",
+    "duration_seconds": 0,
+    "description": "",
+    "source": "hevy",
+    "exercises": [
+      {
+        "name": "Crunch",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 5,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 6,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 7,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 8,
+            "type": "normal",
+            "reps": 25
+          },
+          {
+            "index": 9,
+            "type": "normal",
+            "reps": 25
+          }
+        ]
+      }
+    ],
+    "total_volume_kg": 0.0,
+    "total_sets": 10,
+    "exercise_count": 1
+  },
+  {
     "id": "9033803387df",
     "title": "1 背➕肩后束",
     "start_time": "Aug 6, 2026, 12:41 AM",
