@@ -22870,6 +22870,36 @@
     "exercise_count": 7
   },
   {
+    "id": "0a421b8290f1",
+    "title": "晨间锻炼 ☀️",
+    "start_time": "Dec 6, 2026, 2:16 AM",
+    "end_time": "Dec 6, 2026, 2:26 AM",
+    "duration_seconds": 0,
+    "description": "",
+    "source": "hevy",
+    "exercises": [
+      {
+        "name": "Ab Wheel",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "reps": 15
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "reps": 15
+          }
+        ]
+      }
+    ],
+    "total_volume_kg": 0.0,
+    "total_sets": 2,
+    "exercise_count": 1
+  },
+  {
     "id": "c16a86a86e88",
     "title": "晚间锻炼 🏋️",
     "start_time": "Dec 29, 2025, 11:35 AM",
