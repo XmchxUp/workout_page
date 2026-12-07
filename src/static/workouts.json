@@ -22870,6 +22870,223 @@
     "exercise_count": 7
   },
   {
+    "id": "8fdc151f90be",
+    "title": "1 背➕肩后束",
+    "start_time": "Dec 7, 2026, 4:11 AM",
+    "end_time": "Dec 7, 2026, 5:17 AM",
+    "duration_seconds": 0,
+    "description": "",
+    "source": "hevy",
+    "exercises": [
+      {
+        "name": "Warm Up",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "duration_seconds": 184
+          }
+        ]
+      },
+      {
+        "name": "Lat Pulldown (Cable)",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": 31.75,
+            "reps": 12
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": 31.75,
+            "reps": 15
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "weight_kg": 31.75,
+            "reps": 12
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "weight_kg": 27.22,
+            "reps": 12
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "weight_kg": 22.68,
+            "reps": 12
+          },
+          {
+            "index": 5,
+            "type": "normal",
+            "weight_kg": 22.68,
+            "reps": 15
+          },
+          {
+            "index": 6,
+            "type": "normal",
+            "weight_kg": 22.68,
+            "reps": 20
+          },
+          {
+            "index": 7,
+            "type": "normal",
+            "weight_kg": 22.68,
+            "reps": 15
+          }
+        ]
+      },
+      {
+        "name": "Seated Row (Machine)",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": 77.11,
+            "reps": 12
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": 77.11,
+            "reps": 12
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "weight_kg": 77.11,
+            "reps": 10
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "weight_kg": 77.11,
+            "reps": 12
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "weight_kg": 77.11,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "name": "Rear Delt Reverse Fly (Machine)",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": 18.14,
+            "reps": 12
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": 18.14,
+            "reps": 10
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "weight_kg": 18.14,
+            "reps": 12
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "weight_kg": 18.14,
+            "reps": 10
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "weight_kg": 18.14,
+            "reps": 10
+          }
+        ]
+      },
+      {
+        "name": "Lat Pulldown - Close Grip (Cable)",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": 31.75,
+            "reps": 12
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": 31.75,
+            "reps": 12
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "weight_kg": 31.75,
+            "reps": 12
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "weight_kg": 31.75,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "name": "Pull Up",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "reps": 6
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "reps": 4
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "reps": 5
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "reps": 4
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "reps": 4
+          },
+          {
+            "index": 5,
+            "type": "normal",
+            "reps": 4
+          }
+        ]
+      }
+    ],
+    "total_volume_kg": 9946.99,
+    "total_sets": 29,
+    "exercise_count": 6
+  },
+  {
     "id": "0a421b8290f1",
     "title": "晨间锻炼 ☀️",
     "start_time": "Dec 6, 2026, 2:16 AM",
