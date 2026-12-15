@@ -24098,6 +24098,126 @@
     "exercise_count": 6
   },
   {
+    "id": "cc5114ab6daf",
+    "title": "午间锻炼💪",
+    "start_time": "Dec 15, 2026, 4:24 AM",
+    "end_time": "Dec 15, 2026, 5:40 AM",
+    "duration_seconds": 0,
+    "description": "",
+    "source": "hevy",
+    "exercises": [
+      {
+        "name": "Crunch",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 5,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 6,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 7,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 8,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 9,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 10,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 11,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 12,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 13,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 14,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 15,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 16,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 17,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 18,
+            "type": "normal",
+            "reps": 50
+          },
+          {
+            "index": 19,
+            "type": "normal",
+            "reps": 50
+          }
+        ]
+      }
+    ],
+    "total_volume_kg": 0.0,
+    "total_sets": 20,
+    "exercise_count": 1
+  },
+  {
     "id": "04e1ed2ea8d0",
     "title": "1 背➕肩后束",
     "start_time": "Dec 14, 2026, 4:14 AM",
