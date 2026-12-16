@@ -24098,6 +24098,85 @@
     "exercise_count": 6
   },
   {
+    "id": "b49a3883b9d5",
+    "title": "4 腿➕腹部",
+    "start_time": "Dec 16, 2026, 4:08 AM",
+    "end_time": "Dec 16, 2026, 4:46 AM",
+    "duration_seconds": 0,
+    "description": "",
+    "source": "hevy",
+    "exercises": [
+      {
+        "name": "Warm Up",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "duration_seconds": 267
+          }
+        ]
+      },
+      {
+        "name": "Squat (Barbell)",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": 50.0,
+            "reps": 12
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": 50.0,
+            "reps": 12
+          },
+          {
+            "index": 2,
+            "type": "normal",
+            "weight_kg": 50.0,
+            "reps": 12
+          },
+          {
+            "index": 3,
+            "type": "normal",
+            "weight_kg": 50.0,
+            "reps": 12
+          },
+          {
+            "index": 4,
+            "type": "normal",
+            "weight_kg": 50.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "name": "Bulgarian Split Squat (Dumbbell)",
+        "notes": "",
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": 9.07,
+            "reps": 12
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": 9.07,
+            "reps": 12
+          }
+        ]
+      }
+    ],
+    "total_volume_kg": 3217.68,
+    "total_sets": 8,
+    "exercise_count": 3
+  },
+  {
     "id": "cc5114ab6daf",
     "title": "午间锻炼💪",
     "start_time": "Dec 15, 2026, 4:24 AM",
